@@ -70,7 +70,7 @@ dependencies = [
   "accelerate>=0.23.0",
   "avidtools==0.1.2",
   "stdlibs>=2022.10.9",
-  "langchain>=0.0.300",
+  "langchain>=1.5.0",
   "nemollm>=0.3.0",
   "octoai-sdk>=0.8.0",
   "cmd2==2.4.3",
